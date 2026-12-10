@@ -43,7 +43,7 @@
 
   <ItemGroup>
     <PackageReference Include="AspectInjector" Version="2.9.0" />
-    <PackageReference Include="MSTest.TestFramework" Version="3.6.3" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.11.1" />
   </ItemGroup>
 
   <ItemGroup>
